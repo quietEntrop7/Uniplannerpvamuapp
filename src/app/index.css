@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "../styles/fonts.css";
+
+@theme {
+  --color-pvamu-purple: #3e2b5e;
+  --color-pvamu-gold: #ffcc00;
+  --color-pvamu-light-purple: #5c4a7e;
+  --color-pvamu-light-gold: #ffdd4d;
+}
+
+:root {
+  --pvamu-purple: #3e2b5e;
+  --pvamu-gold: #ffcc00;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  color: #1a1a1a;
+}
